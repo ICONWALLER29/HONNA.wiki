@@ -10,13 +10,14 @@ BIG BRIGHT SMILE!!!!!!!!!!!!
 ------------
 yummyyummyyummy o s c
 PPPPPP bin lo(b=v=)vvvvvvvv(Ic)inggoodddds
-fo_r 2017
-glassesnecccccklace 
-(*(diamonsaaaaaaaamayalasia)*)
-dododngdooddong~<
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>0.0~/
-### kickdoggieassshhhollle
-#findhead#
+&TIME LOCKED 8.2017>
+*NECKLACE
+(*(diamons FROM mayalasia)*)
+![unltimared_pic](https://b-ssl.duitang.com/uploads/item/201412/19/20141219175707_KdZMf.jpeg)
+*DONG~<
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>((0^0)~/)
+### KICKED DOGFIEASSHOLE
+#header#
 *([My Unicorn](http://pp.163.com/chiachengou/pp/12386180.html))
 
 `DO NOT DREAMING ABOUT FUCKING ME`### ## # BEG U HOT
