@@ -17,11 +17,11 @@ dododngdooddong~<
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>0.0~/
 ### kickdoggieassshhhollle
 #findhead#
-`![My Unicorn](http://pp.163.com/chiachengou/pp/12386180.html).`
+`([*My Unicorn](http://pp.163.com/chiachengou/pp/12386180.html))`
 
-`DO NOT DREAMING ABOUT FUCKING ME`### ## # beg u sick
+`DO NOT DREAMING ABOUT FUCKING ME`### ## # BEG U HOT
 00.0)/
 ***
 FORGIVE MY CUTTIE TAILLING
 
-*ADIOT CCCCOWing*[LETARNING TO TALK](http://novel.tingroom.com/html/book/show/78/)
+*ADIOT CCCCOWing*([LETARNING TO TALK](http://novel.tingroom.com/html/book/show/78/))
