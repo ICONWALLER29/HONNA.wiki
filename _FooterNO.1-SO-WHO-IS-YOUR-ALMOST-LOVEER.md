@@ -7,7 +7,7 @@ cuttie missing your darkness
 *FEEDED FISH
 <GEART BUILDING>
 <SUPER FAMILY>
-([hottiDOG](http://www.lavaradio.com/)
+([LAVARADIO](http://www.lavaradio.com/)
 
 <https://github.com/>.
 >huh
