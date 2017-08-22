@@ -22,4 +22,4 @@ dododngdooddong~<
 
 ***
 FORGIVE MY CUTTIE TAILLING
-ADIOT FECCCCOWing
+*ADIOT CCCCOWing*
