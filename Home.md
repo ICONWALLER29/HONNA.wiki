@@ -17,7 +17,7 @@ dododngdooddong~<
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>0.0~/
 ### kickdoggieassshhhollle
 #findhead#
-`([*My Unicorn](http://pp.163.com/chiachengou/pp/12386180.html))`
+`([My Unicorn](http://pp.163.com/chiachengou/pp/12386180.html))`
 
 `DO NOT DREAMING ABOUT FUCKING ME`### ## # BEG U HOT
 00.0)/
